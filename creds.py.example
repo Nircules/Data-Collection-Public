@@ -1,0 +1,10 @@
+# Example credentials file
+# Copy this file to creds.py and fill in your actual credentials
+
+# WooCommerce/Website credentials
+username = "your_username"
+password = "your_password"
+
+# Django API credentials
+api_username = "your_api_username"
+api_password = "your_api_password"
